@@ -1,0 +1,9 @@
+LangChain is a framework used to build applications with Large Language Models.
+
+RAG stands for Retrieval-Augmented Generation. It retrieves relevant information from documents and uses an LLM to generate answers.
+
+Streamlit is a Python framework used to create web applications in Python.
+
+A context-aware chatbot remembers previous conversation history and can answer based on external documents.
+
+FAISS is a vector database used for similarity search and document retrieval.
